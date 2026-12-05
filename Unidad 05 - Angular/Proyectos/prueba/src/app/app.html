@@ -1,5 +1,9 @@
 <div class="container">
     <h1>{{ title() }}</h1>
-    <app-empleado></app-empleado>
+    <app-empleado *ngFor="let emp of empleadosService.empleados()" [info]="emp">
+        <!--
+            Se usa empleados() el parentesis porque es una signal
+        -->
+    </app-empleado>
     <app-pie></app-pie>
 </div>

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { ModeloEmpleado } from '../../modelos/modelo-empleado';
 
 @Component({
@@ -9,15 +9,6 @@ import { ModeloEmpleado } from '../../modelos/modelo-empleado';
 })
 export class Empleado {
 
-  info: ModeloEmpleado;
-
-  constructor() {
-    this.info = {
-      identificador: 1,
-      nombre: "Juan",
-      apellidos: "Garcia López",
-      becario: false
-    }
-  }
+  @Input() info!: ModeloEmpleado;
 
 }
