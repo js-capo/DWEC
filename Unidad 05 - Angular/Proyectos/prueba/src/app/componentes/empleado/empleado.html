@@ -1,9 +1,11 @@
 <div class="card" style="width: 18rem;">
-    <div class="card-header">
-        {{ info.nombre }} - {{ info.apellidos }}
+    <div class="card-header" style="display: flex; align-items: center; justify-content: space-between;">
+        <span>{{ info.nombre }} - {{ info.apellidos }}</span>
+        <button class="btn btn-sm btn-secondary" (click)="ocultar()">Ocultar</button>
     </div>
     <div class="card-body">
         <p class="card-text">Identificador: {{ info.identificador }}</p>
         <p class="card-text">Becario: {{ info.becario }}</p>
+        <button class="btn btn-primary" (click)="mostrarInfoAlert()">mostrarInfoAlert</button>
     </div>
 </div>

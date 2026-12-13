@@ -4,5 +4,6 @@ export interface ModeloEmpleado {
     nombre: string;
     apellidos: string;
     becario: boolean;
+    visible: boolean;
 
 }
