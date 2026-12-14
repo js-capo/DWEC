@@ -1,14 +1,7 @@
 <div class="container">
     <h1>{{ title() }}</h1>
-    <ng-container *ngFor="let emp of empleadosService.empleados()">
-        <app-empleado
-            *ngIf="emp.visible"
-            [info]="emp">
-            <!--
-                    Se usa empleados() el parentesis porque es una signal
-                -->
-        </app-empleado>
-    </ng-container>
+    
+    <router-outlet></router-outlet>
     
     <app-pie></app-pie>
 </div>

@@ -38,4 +38,10 @@ export class ServicioEmpleados {
     },
 
   ]);
+
+  getEmpleadoById(id: number): ModeloEmpleado | undefined {
+    const empleadosActuales = this.empleados();
+    return empleadosActuales.find((empleado) => empleado.identificador === id)
+  }
+
 }

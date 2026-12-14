@@ -1,0 +1,20 @@
+<ng-container *ngIf="empleado as empleado; else noEncontrado">
+    <div>
+        <h2>Detalle del empleado</h2>
+        <ul>
+            <li><strong>Identificador:</strong> {{ empleado.identificador }}</li>
+            <li><strong>Nombre:</strong> {{ empleado.nombre }}</li>
+            <li><strong>Apellidos:</strong> {{ empleado.apellidos }}</li>
+            <li><strong>Becario:</strong> {{ empleado.becario ? 'Si' : 'No' }}</li>
+        </ul>
+        <a class="btn btn-primary" [routerLink]="['/']">Volver al listado</a>
+    </div>
+</ng-container>
+
+<ng-template #noEncontrado>
+    <div>
+        <h2>Empleado no encontrado</h2>
+        <p>El empleado solicitado no existe.</p>
+        <a class="btn btn-primary" [routerLink]="['/']">Volver al listado</a>
+    </div>
+</ng-template>

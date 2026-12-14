@@ -7,5 +7,8 @@
         <p class="card-text">Identificador: {{ info.identificador }}</p>
         <p class="card-text">Becario: {{ info.becario }}</p>
         <button class="btn btn-primary" (click)="mostrarInfoAlert()">mostrarInfoAlert</button>
+        <a class="btn btn-outline-primary" [routerLink]="['/detalle-empleado', info.identificador]" style="margin-left: 8px;">
+            Ver detalle
+        </a>
     </div>
 </div>

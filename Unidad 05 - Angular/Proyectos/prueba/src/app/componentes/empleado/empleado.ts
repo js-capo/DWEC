@@ -1,8 +1,10 @@
 import { Component, Input } from '@angular/core';
 import { ModeloEmpleado } from '../../modelos/modelo-empleado';
+import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [CommonModule, RouterModule],
   selector: 'app-empleado',
   styleUrl: './empleado.css',
   templateUrl: './empleado.html',
